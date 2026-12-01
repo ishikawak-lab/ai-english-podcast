@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Education" />
     <item>
+      <title>2026-12-01 | PSI | Ken's AI English Podcast</title>
+      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-01.mp3</link>
+      <description>[Startup] AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst  |  [Malaysia] Anwar: Google confident in Malaysia's stability, TNB's power capacity  |  [Startup] The China+1 escape hatch is narrowing as the US tariff net sweeps across ASEAN  |  [Startup] India leads Soket’s $27M round after VCs balked at its AI model ambitions  |  [AI] Here’s what you need to know about AI’s potential threat to encryption</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-01.mp3</guid>
+      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-01.mp3" length="5638312" type="audio/mpeg" />
+      <itunes:duration>5:52</itunes:duration>
+    </item>
+    <item>
       <title>2026-11-30 | PREP | Ken's AI English Podcast</title>
       <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-30.mp3</link>
       <description>[Startup] From smart contact lenses to smart bandages, tech is getting closer to the human body  |  [Startup] The future is easier to see than tomorrow: A year-end reflection on geopolitics, AI and the need to think deeply  |  [Japan] White House downplays security risk of Jensen Huang's affair as Nvidia CEO heads to Capitol Hill  |  [Japan] Japan’s factory output unexpectedly dips after inventory buildup  |  [Startup] When AI writes your CV and AI screens it, who gets hired?</description>
@@ -268,15 +277,6 @@
       <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-10-28.mp3</guid>
       <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-10-28.mp3" length="7434284" type="audio/mpeg" />
       <itunes:duration>7:44</itunes:duration>
-    </item>
-    <item>
-      <title>2026-10-27 | PSI | Ken's AI English Podcast</title>
-      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-10-27.mp3</link>
-      <description>[AI] Working with academic communities to build scientific understanding  |  [Malaysia] Gen Z grew up with social media, yet many now want restrictions  |  [Japan] Digital Agency adds AI agent to Gennai government platform  |  [Startup] Fusion startups are giving the government shares in exchange for awards. Is it worth it?  |  [Startup] GlobalFoundries turns its Singapore fabs into a test bed for an AI-run control room</description>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-10-27.mp3</guid>
-      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-10-27.mp3" length="7051015" type="audio/mpeg" />
-      <itunes:duration>7:20</itunes:duration>
     </item>
   </channel>
 </rss>
