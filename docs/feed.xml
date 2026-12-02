@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Education" />
     <item>
+      <title>2026-12-02 | SCR | Ken's AI English Podcast</title>
+      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-02.mp3</link>
+      <description>[Japan] Warren Buffett, legendary investor who built Berkshire Hathaway empire, dies at 96  |  [Startup] AWS is making Anthropic Claude available on-premises for the first time  |  [Startup] OpenAI rolls out Dots agent to ChatGPT Plus  |  [Startup] Instagram cracks down on undisclosed realistic AI-generated content  |  [Startup] Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-02.mp3</guid>
+      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-02.mp3" length="6540686" type="audio/mpeg" />
+      <itunes:duration>6:48</itunes:duration>
+    </item>
+    <item>
       <title>2026-12-01 | PSI | Ken's AI English Podcast</title>
       <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-01.mp3</link>
       <description>[Startup] AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst  |  [Malaysia] Anwar: Google confident in Malaysia's stability, TNB's power capacity  |  [Startup] The China+1 escape hatch is narrowing as the US tariff net sweeps across ASEAN  |  [Startup] India leads Soket’s $27M round after VCs balked at its AI model ambitions  |  [AI] Here’s what you need to know about AI’s potential threat to encryption</description>
@@ -268,15 +277,6 @@
       <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-10-29.mp3</guid>
       <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-10-29.mp3" length="6644341" type="audio/mpeg" />
       <itunes:duration>6:55</itunes:duration>
-    </item>
-    <item>
-      <title>2026-10-28 | SCR | Ken's AI English Podcast</title>
-      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-10-28.mp3</link>
-      <description>[Startup] Parents sue OpenAI, alleging GPT-4o coached their daughter off seizure medication  |  [Startup] The data center boom has an upside: innovation for the US grid  |  [AI] How solid-state transformers could help power the AI boom  |  [Startup] Guidewire buys Hyperexponential for $1.7B in cash  |  [Malaysia] Our cities are polluted, with or without haze</description>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-10-28.mp3</guid>
-      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-10-28.mp3" length="7434284" type="audio/mpeg" />
-      <itunes:duration>7:44</itunes:duration>
     </item>
   </channel>
 </rss>
