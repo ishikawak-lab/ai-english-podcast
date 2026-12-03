@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Education" />
     <item>
+      <title>2026-12-03 | Before-After-Bridge | Ken's AI English Podcast</title>
+      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-03.mp3</link>
+      <description>[Malaysia] Projek pusat data baharu tertakluk caj sambungan beban lebih tinggi  |  [Japan] Time is right for sovereign AI in Japan, Sakana AI CEO says  |  [AI] Molmo 3: Bringing 3D understanding and grounding to an open vision-language model  |  [Startup] Malaysia’s 5.2 per cent growth forecast runs on servers it may not be allowed to ship  |  [AI] Intuit and OpenAI build NightFalcon to secure complex workflows</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-03.mp3</guid>
+      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-03.mp3" length="7552147" type="audio/mpeg" />
+      <itunes:duration>7:52</itunes:duration>
+    </item>
+    <item>
       <title>2026-12-02 | SCR | Ken's AI English Podcast</title>
       <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-02.mp3</link>
       <description>[Japan] Warren Buffett, legendary investor who built Berkshire Hathaway empire, dies at 96  |  [Startup] AWS is making Anthropic Claude available on-premises for the first time  |  [Startup] OpenAI rolls out Dots agent to ChatGPT Plus  |  [Startup] Instagram cracks down on undisclosed realistic AI-generated content  |  [Startup] Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture</description>
@@ -268,15 +277,6 @@
       <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-10-30.mp3</guid>
       <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-10-30.mp3" length="5846875" type="audio/mpeg" />
       <itunes:duration>6:05</itunes:duration>
-    </item>
-    <item>
-      <title>2026-10-29 | Before-After-Bridge | Ken's AI English Podcast</title>
-      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-10-29.mp3</link>
-      <description>[Startup] Microsoft recorded $10 billion in revenue from OpenAI  |  [Startup] Google expands AI Search ads globally as core ad growth slows  |  [Startup] Upwind raises $400M after walking away from Datadog acquisition offer  |  [Startup] Microsoft just shared Azure’s actual revenue in dollars: $33.2 billion  |  [AI] The Download: dead startups fueling AI and interspecies communication</description>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-10-29.mp3</guid>
-      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-10-29.mp3" length="6644341" type="audio/mpeg" />
-      <itunes:duration>6:55</itunes:duration>
     </item>
   </channel>
 </rss>
