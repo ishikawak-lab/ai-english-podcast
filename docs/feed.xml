@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Education" />
     <item>
+      <title>2026-12-05 | 5Ws+H | Ken's AI English Podcast</title>
+      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-05.mp3</link>
+      <description>[Startup] OpenAI’s annualized revenue reportedly hovers at $50B  |  [Startup] OpenAI is restricting its independent evaluators, Apollo Research exec says  |  [Startup] TSMC adds $100B to Arizona factory because everyone is thirsty for chips  |  [AI] The Download: Air-breathing satellites and AI’s drug industry takeover  |  [AI] Here’s how AI is hijacking the drug industry from the inside</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-05.mp3</guid>
+      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-05.mp3" length="7091974" type="audio/mpeg" />
+      <itunes:duration>7:23</itunes:duration>
+    </item>
+    <item>
       <title>2026-12-04 | SOAR | Ken's AI English Podcast</title>
       <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-04.mp3</link>
       <description>[Japan] Japan court recognizes overseas same-sex marriage in first-of-its-kind ruling, lawyers say  |  [Japan] Kobe court finds same-sex marriage from abroad valid  |  [AI] Welcome Qwen 4: Cutting-edge intelligence on-device  |  [Startup] Inference startup Baseten raises $3B at $30B valuation  |  [Startup] Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate</description>
@@ -268,15 +277,6 @@
       <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-02.mp3</guid>
       <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-02.mp3" length="5416795" type="audio/mpeg" />
       <itunes:duration>5:38</itunes:duration>
-    </item>
-    <item>
-      <title>2026-10-31 | 5Ws+H | Ken's AI English Podcast</title>
-      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-10-31.mp3</link>
-      <description>[Startup] Apple CEO says the company doesn’t ‘want to ship AI for AI’s sake’  |  [AI] We urgently need to monitor AI agents’ actions in real time  |  [Startup] North Korea’s hiring scam just cost Binance US$6.3B. SEA’s engineers are on the shortlist  |  [Startup] Judge allows NAACP lawsuit over xAI data center pollution to move forward  |  [Startup] OpenAI reportedly lowers funding target for new round</description>
-      <pubDate>Sat, 31 Oct 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-10-31.mp3</guid>
-      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-10-31.mp3" length="7757366" type="audio/mpeg" />
-      <itunes:duration>8:04</itunes:duration>
     </item>
   </channel>
 </rss>
