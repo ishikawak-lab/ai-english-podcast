@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Education" />
     <item>
+      <title>2026-12-06 | Pyramid | Ken's AI English Podcast</title>
+      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-06.mp3</link>
+      <description>[Startup] OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’  |  [Startup] Jensen Huang does not recall  |  [Startup] YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts  |  [Japan] On a cliff in Hokkaido, a chef finds his perfect grilling spot  |  [AI] Joint statement from OpenAI and Anthropic on recent advances in cryptography</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-06.mp3</guid>
+      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-06.mp3" length="5316901" type="audio/mpeg" />
+      <itunes:duration>5:32</itunes:duration>
+    </item>
+    <item>
       <title>2026-12-05 | 5Ws+H | Ken's AI English Podcast</title>
       <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-05.mp3</link>
       <description>[Startup] OpenAI’s annualized revenue reportedly hovers at $50B  |  [Startup] OpenAI is restricting its independent evaluators, Apollo Research exec says  |  [Startup] TSMC adds $100B to Arizona factory because everyone is thirsty for chips  |  [AI] The Download: Air-breathing satellites and AI’s drug industry takeover  |  [AI] Here’s how AI is hijacking the drug industry from the inside</description>
@@ -268,15 +277,6 @@
       <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-03.mp3</guid>
       <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-03.mp3" length="5121296" type="audio/mpeg" />
       <itunes:duration>5:20</itunes:duration>
-    </item>
-    <item>
-      <title>2026-11-02 | PREP | Ken's AI English Podcast</title>
-      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-02.mp3</link>
-      <description>[Startup] TechCrunch Mobility: A new, bigger AV boom is here  |  [Malaysia] Confidence pact loosens BN’s hold on Anwar’s govt, say analysts  |  [Malaysia] Sarawak's economic paradox  |  [Startup] AI can make tech CEOs’ lives easier. What about everyone else?  |  [Startup] Binance resumes withdrawals following $6.3 billion breach</description>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-02.mp3</guid>
-      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-02.mp3" length="5416795" type="audio/mpeg" />
-      <itunes:duration>5:38</itunes:duration>
     </item>
   </channel>
 </rss>
