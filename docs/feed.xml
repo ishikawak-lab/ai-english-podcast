@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Education" />
     <item>
+      <title>2026-12-07 | PREP | Ken's AI English Podcast</title>
+      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-07.mp3</link>
+      <description>[Japan] ‘Hunger Games’ leads slow post-holiday box office weekend  |  [Malaysia] Dollar stands tall as traders turn to the Fed  |  [RealEstate] Negative jobs report won’t stop the Fed from hiking rates  |  [Startup] Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’  |  [Startup] When your first big client starts running your startup</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-07.mp3</guid>
+      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-07.mp3" length="6972020" type="audio/mpeg" />
+      <itunes:duration>7:15</itunes:duration>
+    </item>
+    <item>
       <title>2026-12-06 | Pyramid | Ken's AI English Podcast</title>
       <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-06.mp3</link>
       <description>[Startup] OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’  |  [Startup] Jensen Huang does not recall  |  [Startup] YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts  |  [Japan] On a cliff in Hokkaido, a chef finds his perfect grilling spot  |  [AI] Joint statement from OpenAI and Anthropic on recent advances in cryptography</description>
@@ -268,15 +277,6 @@
       <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-04.mp3</guid>
       <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-04.mp3" length="7965927" type="audio/mpeg" />
       <itunes:duration>8:17</itunes:duration>
-    </item>
-    <item>
-      <title>2026-11-03 | PSI | Ken's AI English Podcast</title>
-      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-03.mp3</link>
-      <description>[Startup] Are AI fears genuine? Why we should demand evidence, not alarm  |  [Startup] Ukraine’s new pocket-sized gadget turns Russian drones’ cameras against them  |  [AI] The agentic web is here  |  [Startup] Apple may try to increase revenue by doing…something with third-party AI apps  |  [Startup] In Southeast Asia, winning at home may no longer be enough</description>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-03.mp3</guid>
-      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-03.mp3" length="5121296" type="audio/mpeg" />
-      <itunes:duration>5:20</itunes:duration>
     </item>
   </channel>
 </rss>
