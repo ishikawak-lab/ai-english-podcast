@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Education" />
     <item>
+      <title>2026-12-08 | PSI | Ken's AI English Podcast</title>
+      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-08.mp3</link>
+      <description>[Startup] Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up  |  [Startup] ASEAN’s AI boom meets its first speed bump as Maybank sees growth easing in 2027  |  [AI] The Download: OpenAI’s chief scientist has an AI slowdown plan  |  [AI] OpenAI’s chief scientist: “We must establish a stopping point”  |  [Japan] Koizumi brushes off questions of U.S. pressure to hike defense spending</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-08.mp3</guid>
+      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-08.mp3" length="6284895" type="audio/mpeg" />
+      <itunes:duration>6:32</itunes:duration>
+    </item>
+    <item>
       <title>2026-12-07 | PREP | Ken's AI English Podcast</title>
       <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-07.mp3</link>
       <description>[Japan] ‘Hunger Games’ leads slow post-holiday box office weekend  |  [Malaysia] Dollar stands tall as traders turn to the Fed  |  [RealEstate] Negative jobs report won’t stop the Fed from hiking rates  |  [Startup] Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’  |  [Startup] When your first big client starts running your startup</description>
@@ -268,15 +277,6 @@
       <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-05.mp3</guid>
       <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-05.mp3" length="7180163" type="audio/mpeg" />
       <itunes:duration>7:28</itunes:duration>
-    </item>
-    <item>
-      <title>2026-11-04 | SCR | Ken's AI English Podcast</title>
-      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-04.mp3</link>
-      <description>[Startup] Could AI agents break fractional-reserve banking?  |  [Malaysia] Strong growth revives case for OPR hike [WATCH]  |  [Startup] Thailand’s labour crisis and the refugees building its AI future  |  [Startup] Orbital Matter 3D-printed the first rigid beam in the vacuum of space  |  [AI] The Download: controlling AI agents and “Super Intelligence” loyalty tests</description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-04.mp3</guid>
-      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-04.mp3" length="7965927" type="audio/mpeg" />
-      <itunes:duration>8:17</itunes:duration>
     </item>
   </channel>
 </rss>
