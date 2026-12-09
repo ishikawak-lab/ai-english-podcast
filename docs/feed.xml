@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Education" />
     <item>
+      <title>2026-12-09 | SCR | Ken's AI English Podcast</title>
+      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-09.mp3</link>
+      <description>[Startup] Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers  |  [Startup] Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round  |  [Malaysia] Claude helped find dwarf planet candidate, says Anthropic  |  [Japan] LDP lawmakers call for five-year ¥86 trillion defense spending plan  |  [Startup] Atome borrows US$170M as Malaysia’s BNPL rulebook tightens</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-09.mp3</guid>
+      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-09.mp3" length="6041643" type="audio/mpeg" />
+      <itunes:duration>6:17</itunes:duration>
+    </item>
+    <item>
       <title>2026-12-08 | PSI | Ken's AI English Podcast</title>
       <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-08.mp3</link>
       <description>[Startup] Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up  |  [Startup] ASEAN’s AI boom meets its first speed bump as Maybank sees growth easing in 2027  |  [AI] The Download: OpenAI’s chief scientist has an AI slowdown plan  |  [AI] OpenAI’s chief scientist: “We must establish a stopping point”  |  [Japan] Koizumi brushes off questions of U.S. pressure to hike defense spending</description>
@@ -268,15 +277,6 @@
       <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-06.mp3</guid>
       <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-06.mp3" length="6196287" type="audio/mpeg" />
       <itunes:duration>6:27</itunes:duration>
-    </item>
-    <item>
-      <title>2026-11-05 | Before-After-Bridge | Ken's AI English Podcast</title>
-      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-05.mp3</link>
-      <description>[Malaysia] More Malaysians are turning to AI before they search  |  [Malaysia] AI push to transform government, unlock growth for Malaysian businesses  |  [Startup] AI chatbots cave on climate facts under pressure, and SEA’s languages may fare worst  |  [AI] A thousand fewer paths to root  |  [Startup] Grab’s Q3 shows a superapp quietly turning into a lender</description>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-05.mp3</guid>
-      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-05.mp3" length="7180163" type="audio/mpeg" />
-      <itunes:duration>7:28</itunes:duration>
     </item>
   </channel>
 </rss>
