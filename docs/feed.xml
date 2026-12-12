@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Education" />
     <item>
+      <title>2026-12-12 | 5Ws+H | Ken's AI English Podcast</title>
+      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-12.mp3</link>
+      <description>[AI] Introducing GPT‑6.3 Astra  |  [Startup] Anthropic co-founder Tom Brown is giving kids a piece of the AI boom  |  [Japan] U.S. ‘encouraged’ by Japan defense spending plan, but says more work ahead  |  [Japan] 'Japanese first' party eyes gains in local politics as Diet seat cuts loom  |  [Malaysia] Anwar urges states, local councils to maximise ECRL’s economic potential</description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-12.mp3</guid>
+      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-12.mp3" length="7816297" type="audio/mpeg" />
+      <itunes:duration>8:08</itunes:duration>
+    </item>
+    <item>
       <title>2026-12-11 | SOAR | Ken's AI English Podcast</title>
       <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-11.mp3</link>
       <description>[Startup] AI agent Instinct rolls out its own app ahead of WhatsApp removal  |  [Startup] Singapore’s learners are pairing agentic AI courses with critical thinking, Coursera data shows  |  [Startup] Huawei Cloud deepens ecosystem collaboration in Asia Pacific to build an open agentic cloud  |  [AI] AI is infiltrating IVF. We don’t know if it’s actually helping.  |  [Malaysia] Unioleo's IPO draws 1.16 times subscription</description>
@@ -268,15 +277,6 @@
       <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-13.mp3</guid>
       <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-13.mp3" length="10483295" type="audio/mpeg" />
       <itunes:duration>10:55</itunes:duration>
-    </item>
-    <item>
-      <title>2026-11-12 | Before-After-Bridge | Ken's AI English Podcast</title>
-      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-12.mp3</link>
-      <description>[Japan] Japan wants nuclear submarines, but can it overcome the obstacles?  |  [Startup] Nvidia’s stock drops as board reportedly preps to oust CEO Jensen Huang  |  [Startup] The unfolding Jensen Huang scandal: a timeline  |  [Startup] Airwallex’s US$1.5B Singapore pledge dwarfs the island’s entire fintech funding haul  |  [Malaysia] Najib's conditional pardon: Johor MB tells DAP, Amanah to seek Anwar's explanation</description>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-12.mp3</guid>
-      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-12.mp3" length="8202910" type="audio/mpeg" />
-      <itunes:duration>8:32</itunes:duration>
     </item>
   </channel>
 </rss>
