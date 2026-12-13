@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Education" />
     <item>
+      <title>2026-12-13 | Pyramid | Ken's AI English Podcast</title>
+      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-13.mp3</link>
+      <description>[Startup] Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers  |  [Japan] AI bust threat gets Xi’s attention as China faces off Against U.S.  |  [Startup] Singapore’s learners are pairing agentic AI courses with critical thinking, Coursera data shows  |  [Japan] ANA sets up firm to train pilots amid rising travel demand  |  [Malaysia] Trump tells Zelenskyy: 'You gotta get the peace deal done' ahead of G20 summit</description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-13.mp3</guid>
+      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-13.mp3" length="5710619" type="audio/mpeg" />
+      <itunes:duration>5:56</itunes:duration>
+    </item>
+    <item>
       <title>2026-12-12 | 5Ws+H | Ken's AI English Podcast</title>
       <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-12.mp3</link>
       <description>[AI] Introducing GPT‑6.3 Astra  |  [Startup] Anthropic co-founder Tom Brown is giving kids a piece of the AI boom  |  [Japan] U.S. ‘encouraged’ by Japan defense spending plan, but says more work ahead  |  [Japan] 'Japanese first' party eyes gains in local politics as Diet seat cuts loom  |  [Malaysia] Anwar urges states, local councils to maximise ECRL’s economic potential</description>
@@ -268,15 +277,6 @@
       <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-14.mp3</guid>
       <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-14.mp3" length="6493456" type="audio/mpeg" />
       <itunes:duration>6:45</itunes:duration>
-    </item>
-    <item>
-      <title>2026-11-13 | SOAR | Ken's AI English Podcast</title>
-      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-13.mp3</link>
-      <description>[Startup] The unfolding Jensen Huang scandal: a timeline  |  [Startup] Jensen Huang quits Nvidia, and Southeast Asia’s chip hubs inherit the fallout  |  [RealEstate] Exclusive: ARA forms AI Task Force to back licensee-in-the-loop laws  |  [Japan] How social media is influencing Japanese children’s views on immigrants  |  [Startup] Nebius tests the neocloud playbook with $40 billion in planned spending</description>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-13.mp3</guid>
-      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-13.mp3" length="10483295" type="audio/mpeg" />
-      <itunes:duration>10:55</itunes:duration>
     </item>
   </channel>
 </rss>
