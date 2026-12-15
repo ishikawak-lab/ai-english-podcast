@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Education" />
     <item>
+      <title>2026-12-15 | PSI | Ken's AI English Podcast</title>
+      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-15.mp3</link>
+      <description>[Startup] Nvidia reportedly pauses AI chip shipments to China  |  [Startup] Freebuff raises $15M as it bets ads can pay for free AI tools  |  [AI] AI use is accelerating. So is the gap between companies.  |  [Startup] UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct  |  [AI] AI taught robots to think. Now they need to learn to move.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-15.mp3</guid>
+      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-15.mp3" length="7265427" type="audio/mpeg" />
+      <itunes:duration>7:34</itunes:duration>
+    </item>
+    <item>
       <title>2026-12-14 | PREP | Ken's AI English Podcast</title>
       <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-14.mp3</link>
       <description>[Startup] “Confidently wrong”: What SEA founders learnt after handing their businesses to AI agents  |  [Startup] What AI changed for a business with no developer and no marketing team  |  [Startup] Tool first, problem later: The mistake I’ve now watched twice over the last decade  |  [Startup] In 2027, Apple could launch smart glasses and so many iPhones  |  [RealEstate] Why the credit score shift hits FHA harder than the market thinks</description>
@@ -268,15 +277,6 @@
       <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-16.mp3</guid>
       <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-16.mp3" length="5441871" type="audio/mpeg" />
       <itunes:duration>5:40</itunes:duration>
-    </item>
-    <item>
-      <title>2026-11-15 | Pyramid | Ken's AI English Podcast</title>
-      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-15.mp3</link>
-      <description>[Startup] Where was Nvidia’s security team?  |  [Startup] Elon Musk, other tech execs sign petition calling on Nvidia to reinstate Jensen Huang  |  [Startup] Jensen Huang resigns from Nvidia as alleged spy affair wipes US$300B  |  [Japan] Global powers converge on Manila as ASEAN summit kicks off  |  [Malaysia] Three tankers catch fire after hitting mines in Hormuz</description>
-      <pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-15.mp3</guid>
-      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-15.mp3" length="5571856" type="audio/mpeg" />
-      <itunes:duration>5:48</itunes:duration>
     </item>
   </channel>
 </rss>
