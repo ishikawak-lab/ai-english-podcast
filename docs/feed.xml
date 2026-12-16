@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Education" />
     <item>
+      <title>2026-12-16 | SCR | Ken's AI English Podcast</title>
+      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-16.mp3</link>
+      <description>[Japan] Takaichi meets Trump; explains Japan's security policy  |  [Japan] Visitors from Asia prop up Japan’s tourist arrivals by 3% in November  |  [Japan] Elementary and junior high school enrollment in Japan falls to record lows  |  [AI] Dynamic Weird Machine Programming  |  [AI] NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-16.mp3</guid>
+      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-16.mp3" length="6171628" type="audio/mpeg" />
+      <itunes:duration>6:25</itunes:duration>
+    </item>
+    <item>
       <title>2026-12-15 | PSI | Ken's AI English Podcast</title>
       <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-15.mp3</link>
       <description>[Startup] Nvidia reportedly pauses AI chip shipments to China  |  [Startup] Freebuff raises $15M as it bets ads can pay for free AI tools  |  [AI] AI use is accelerating. So is the gap between companies.  |  [Startup] UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct  |  [AI] AI taught robots to think. Now they need to learn to move.</description>
@@ -268,15 +277,6 @@
       <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-17.mp3</guid>
       <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-17.mp3" length="6371830" type="audio/mpeg" />
       <itunes:duration>6:38</itunes:duration>
-    </item>
-    <item>
-      <title>2026-11-16 | PREP | Ken's AI English Podcast</title>
-      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-16.mp3</link>
-      <description>[Malaysia] Nvidia allies plan 'war room' to push for Jensen Huang's return  |  [Malaysia] AI safety must protect human lives and the human mind  |  [Startup] Is bad news for Jensen Huang also bad news for the AI industry?  |  [Japan] U.S. Treasury chief wants answers soon from Nvidia  |  [Japan] Nvidia feels the heat on CEO search as Bessent calls for shakeup</description>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-16.mp3</guid>
-      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-16.mp3" length="5441871" type="audio/mpeg" />
-      <itunes:duration>5:40</itunes:duration>
     </item>
   </channel>
 </rss>
