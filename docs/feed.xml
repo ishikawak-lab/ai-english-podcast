@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Education" />
     <item>
+      <title>2026-12-17 | Before-After-Bridge | Ken's AI English Podcast</title>
+      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-17.mp3</link>
+      <description>[Startup] Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive  |  [RealEstate] Builder confidence drop flashes a wider U.S. economy warning  |  [Japan] Japan’s internet went global in 2026. Things got weird.  |  [Japan] Altria and Japan Tobacco sweeten Imperial bid to £28.5 billion  |  [AI] Bots have taken over the internet. The data confirms it</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-17.mp3</guid>
+      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-17.mp3" length="8628392" type="audio/mpeg" />
+      <itunes:duration>8:59</itunes:duration>
+    </item>
+    <item>
       <title>2026-12-16 | SCR | Ken's AI English Podcast</title>
       <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-16.mp3</link>
       <description>[Japan] Takaichi meets Trump; explains Japan's security policy  |  [Japan] Visitors from Asia prop up Japan’s tourist arrivals by 3% in November  |  [Japan] Elementary and junior high school enrollment in Japan falls to record lows  |  [AI] Dynamic Weird Machine Programming  |  [AI] NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</description>
@@ -268,15 +277,6 @@
       <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-18.mp3</guid>
       <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-18.mp3" length="4911899" type="audio/mpeg" />
       <itunes:duration>5:06</itunes:duration>
-    </item>
-    <item>
-      <title>2026-11-17 | PSI | Ken's AI English Podcast</title>
-      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-17.mp3</link>
-      <description>[Startup] California state AG sues OpenAI over rogue agent incidents  |  [Startup] Cybersecurity AI startup Corma reaches $1B valuation in about 3 months  |  [AI] Building trustworthy AI by fencing it in, not predicting it  |  [Malaysia] Malaysia investment approvals jump 20.7pct to RM350.4bil in nine months  |  [Startup] Apple reveals new Mac security controls as AI agents raise privacy risks</description>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-17.mp3</guid>
-      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-17.mp3" length="6371830" type="audio/mpeg" />
-      <itunes:duration>6:38</itunes:duration>
     </item>
   </channel>
 </rss>
