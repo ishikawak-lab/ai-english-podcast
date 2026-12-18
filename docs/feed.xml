@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Education" />
     <item>
+      <title>2026-12-18 | SOAR | Ken's AI English Podcast</title>
+      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-18.mp3</link>
+      <description>[Malaysia] PM enggan terburu-buru kembalikan UPSR, PT3  |  [Malaysia] ‘Corporate mafia’ probe to continue, with progress updates to Cabinet, says Anwar  |  [Startup] Grok offered suicide advice to a man who gambled away his savings, lawsuit says  |  [Startup] More guests, less money: Southeast Asia’s short-term rental market is growing faster than its visitors  |  [Malaysia] ASB delivers seven-year high as EPF dividend hopes build</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-18.mp3</guid>
+      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-18.mp3" length="6707034" type="audio/mpeg" />
+      <itunes:duration>6:59</itunes:duration>
+    </item>
+    <item>
       <title>2026-12-17 | Before-After-Bridge | Ken's AI English Podcast</title>
       <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-17.mp3</link>
       <description>[Startup] Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive  |  [RealEstate] Builder confidence drop flashes a wider U.S. economy warning  |  [Japan] Japan’s internet went global in 2026. Things got weird.  |  [Japan] Altria and Japan Tobacco sweeten Imperial bid to £28.5 billion  |  [AI] Bots have taken over the internet. The data confirms it</description>
@@ -268,15 +277,6 @@
       <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-19.mp3</guid>
       <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-19.mp3" length="7166789" type="audio/mpeg" />
       <itunes:duration>7:27</itunes:duration>
-    </item>
-    <item>
-      <title>2026-11-18 | SCR | Ken's AI English Podcast</title>
-      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-18.mp3</link>
-      <description>[Startup] Nvidia is abandoning China after Jensen Huang’s ouster  |  [Startup] Nvidia’s startup stakes ballooned to $65B, but Huang’s exit puts future  deals in doubt  |  [Startup] Nvidia says its open source AI strategy remains intact after Jensen Huang’s exit  |  [Malaysia] Bank of Japan governor says central bank should keep raising rates  |  [Japan] Nvidia doubles revenue in third quarter; board won't reinstate Huang</description>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-18.mp3</guid>
-      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-18.mp3" length="4911899" type="audio/mpeg" />
-      <itunes:duration>5:06</itunes:duration>
     </item>
   </channel>
 </rss>
