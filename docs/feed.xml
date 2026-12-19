@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Education" />
     <item>
+      <title>2026-12-19 | 5Ws+H | Ken's AI English Podcast</title>
+      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-19.mp3</link>
+      <description>[Japan] Strong Hokkaido quake prompts rare advisory for subsequent temblor  |  [Startup] Anthropic wants to pace AI development. Wall Street is betting on acceleration.  |  [Japan] Japan approves sweeping overhaul of its security policy  |  [AI] Introducing GPT-Live-1.2 with full-duplex video  |  [Startup] a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-19.mp3</guid>
+      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-19.mp3" length="7440134" type="audio/mpeg" />
+      <itunes:duration>7:45</itunes:duration>
+    </item>
+    <item>
       <title>2026-12-18 | SOAR | Ken's AI English Podcast</title>
       <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-18.mp3</link>
       <description>[Malaysia] PM enggan terburu-buru kembalikan UPSR, PT3  |  [Malaysia] ‘Corporate mafia’ probe to continue, with progress updates to Cabinet, says Anwar  |  [Startup] Grok offered suicide advice to a man who gambled away his savings, lawsuit says  |  [Startup] More guests, less money: Southeast Asia’s short-term rental market is growing faster than its visitors  |  [Malaysia] ASB delivers seven-year high as EPF dividend hopes build</description>
@@ -268,15 +277,6 @@
       <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-20.mp3</guid>
       <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-20.mp3" length="7628634" type="audio/mpeg" />
       <itunes:duration>7:56</itunes:duration>
-    </item>
-    <item>
-      <title>2026-11-19 | Before-After-Bridge | Ken's AI English Podcast</title>
-      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-19.mp3</link>
-      <description>[Startup] Amidst fears of AI cyberattacks, Satya Nadella says lots of critical infrastructure is ‘unpatchable’  |  [Startup] A 750-chip ceiling: How US curbs redraw the map for Malaysia’s AI data centres  |  [Japan] Nvidia turmoil spurs valuation rethink of Japan’s AI shares  |  [RealEstate] Why housing construction is sliding back toward COVID-era lows  |  [RealEstate] Single-family permits telegraph a weakened 2027 building pipeline</description>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-19.mp3</guid>
-      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-19.mp3" length="7166789" type="audio/mpeg" />
-      <itunes:duration>7:27</itunes:duration>
     </item>
   </channel>
 </rss>
