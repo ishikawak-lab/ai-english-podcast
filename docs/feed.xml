@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Education" />
     <item>
+      <title>2026-12-21 | PREP | Ken's AI English Podcast</title>
+      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-21.mp3</link>
+      <description>[Malaysia] Military armed for cyber war amid 200,000 attacks  |  [Malaysia] How M’sia shaped Poh Si Teng’s Oscar-shortlisted film about Gaza  |  [Startup] US Senate passes new chip export controls  |  [Malaysia] AI: The unconventional route to dismantling organisational bureaucracy  |  [Japan] How LiSA became the voice of anime music — and a Grammy nominee</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-21.mp3</guid>
+      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-21.mp3" length="7540026" type="audio/mpeg" />
+      <itunes:duration>7:51</itunes:duration>
+    </item>
+    <item>
       <title>2026-12-19 | 5Ws+H | Ken's AI English Podcast</title>
       <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-19.mp3</link>
       <description>[Malaysia] Punch: Why are we crying over a monkey we never knew?  |  [Startup] FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’  |  [Startup] Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?  |  [Malaysia] Malaysia’s drug crisis demands action beyond the gallows  |  [Malaysia] Krisis dadah menuntut tindakan melangkaui tali gantung</description>
@@ -268,15 +277,6 @@
       <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-21.mp3</guid>
       <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-21.mp3" length="7677953" type="audio/mpeg" />
       <itunes:duration>7:59</itunes:duration>
-    </item>
-    <item>
-      <title>2026-11-20 | SOAR | Ken's AI English Podcast</title>
-      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-20.mp3</link>
-      <description>[Malaysia] US approved nearly 900,000 AI chip shipments to China in six months  |  [Japan] Meta says 'reevaluating' 2030 net zero target amid AI buildout  |  [Japan] The 20-year-old who thinks AI will kill us  |  [Malaysia] AI surge could strain US capacity and overheat economy  |  [Malaysia] APEC ministers call for WTO reform, deeper regional trade integration</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-20.mp3</guid>
-      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-20.mp3" length="7628634" type="audio/mpeg" />
-      <itunes:duration>7:56</itunes:duration>
     </item>
   </channel>
 </rss>
