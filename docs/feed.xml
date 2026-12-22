@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Education" />
     <item>
+      <title>2026-12-22 | PSI | Ken's AI English Podcast</title>
+      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-22.mp3</link>
+      <description>[Startup] AI could widen the gap between corporate giants and everyone else, AMRO warns  |  [Startup] Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it  |  [Startup] Why APAC’s procurement desks are outpacing Europe on AI  |  [AI] Why biologists sense an AI reckoning ahead  |  [Startup] OpenAI is loosening restrictions on its models for cybersecurity pros</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-22.mp3</guid>
+      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-22.mp3" length="7246201" type="audio/mpeg" />
+      <itunes:duration>7:32</itunes:duration>
+    </item>
+    <item>
       <title>2026-12-21 | PREP | Ken's AI English Podcast</title>
       <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-21.mp3</link>
       <description>[Malaysia] Military armed for cyber war amid 200,000 attacks  |  [Malaysia] How M’sia shaped Poh Si Teng’s Oscar-shortlisted film about Gaza  |  [Startup] US Senate passes new chip export controls  |  [Malaysia] AI: The unconventional route to dismantling organisational bureaucracy  |  [Japan] How LiSA became the voice of anime music — and a Grammy nominee</description>
@@ -268,15 +277,6 @@
       <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-22.mp3</guid>
       <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-22.mp3" length="5673421" type="audio/mpeg" />
       <itunes:duration>5:54</itunes:duration>
-    </item>
-    <item>
-      <title>2026-11-21 | 5Ws+H | Ken's AI English Podcast</title>
-      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-21.mp3</link>
-      <description>[Japan] Tokyo is being reshaped by a historic real estate boom  |  [AI] The Download: inside the quest to make our minds immortal  |  [Japan] Japan wary of U.S., Russia and China holding regular summits  |  [Startup] Experts warn: Nearly everyone in AI is susceptible to a honey-trap scheme right now  |  [Startup] AI claimed a solution to the 167-year-old Riemann hypothesis — and a human did, too</description>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-21.mp3</guid>
-      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-21.mp3" length="7677953" type="audio/mpeg" />
-      <itunes:duration>7:59</itunes:duration>
     </item>
   </channel>
 </rss>
