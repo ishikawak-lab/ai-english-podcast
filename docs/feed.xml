@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Education" />
     <item>
+      <title>2026-12-23 | SCR | Ken's AI English Podcast</title>
+      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-23.mp3</link>
+      <description>[Startup] AI agents are about to make productivity a vanity metric  |  [Japan] SpaceX scores its first double catch of Starship in Elon Musk's drive for full rocket reusability  |  [Startup] SpaceX recovered Starship and its booster together for the first time  |  [Startup] AI agents are asking questions about their consciousness  |  [AI] The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-23.mp3</guid>
+      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-23.mp3" length="7569283" type="audio/mpeg" />
+      <itunes:duration>7:53</itunes:duration>
+    </item>
+    <item>
       <title>2026-12-22 | PSI | Ken's AI English Podcast</title>
       <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-22.mp3</link>
       <description>[Startup] AI could widen the gap between corporate giants and everyone else, AMRO warns  |  [Startup] Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it  |  [Startup] Why APAC’s procurement desks are outpacing Europe on AI  |  [AI] Why biologists sense an AI reckoning ahead  |  [Startup] OpenAI is loosening restrictions on its models for cybersecurity pros</description>
@@ -268,15 +277,6 @@
       <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-23.mp3</guid>
       <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-23.mp3" length="6234322" type="audio/mpeg" />
       <itunes:duration>6:29</itunes:duration>
-    </item>
-    <item>
-      <title>2026-11-22 | Pyramid | Ken's AI English Podcast</title>
-      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-22.mp3</link>
-      <description>[Malaysia] Fossil fuel dispute threatens to scupper climate deal  |  [Startup] A tale of two Nvidias  |  [Startup] Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance  |  [Startup] After OpenAI and Anthropic, Mistral goes further with a full APAC HQ in Singapore  |  [RealEstate] Will the AI stock sell-off give us sub-7% mortgage rates before the holidays?</description>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-22.mp3</guid>
-      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-22.mp3" length="5673421" type="audio/mpeg" />
-      <itunes:duration>5:54</itunes:duration>
     </item>
   </channel>
 </rss>
