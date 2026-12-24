@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Education" />
     <item>
+      <title>2026-12-24 | Before-After-Bridge | Ken's AI English Podcast</title>
+      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-24.mp3</link>
+      <description>[Startup] Inside Anthropic, AI agents run the show and humans try to catch up  |  [Malaysia] Seven Umno ministers, five deputies submit resignation letters  |  [Startup] Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’  |  [Startup] Malaysia’s chip boom has a clear 2027 and a foggy 2028  |  [Startup] Tesla delivers its first Cybercab to a private customer</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-24.mp3</guid>
+      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-24.mp3" length="6888428" type="audio/mpeg" />
+      <itunes:duration>7:10</itunes:duration>
+    </item>
+    <item>
       <title>2026-12-23 | SCR | Ken's AI English Podcast</title>
       <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-23.mp3</link>
       <description>[Startup] AI agents are about to make productivity a vanity metric  |  [Japan] SpaceX scores its first double catch of Starship in Elon Musk's drive for full rocket reusability  |  [Startup] SpaceX recovered Starship and its booster together for the first time  |  [Startup] AI agents are asking questions about their consciousness  |  [AI] The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</description>
@@ -268,15 +277,6 @@
       <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-24.mp3</guid>
       <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-24.mp3" length="6992082" type="audio/mpeg" />
       <itunes:duration>7:17</itunes:duration>
-    </item>
-    <item>
-      <title>2026-11-23 | PREP | Ken's AI English Podcast</title>
-      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-23.mp3</link>
-      <description>[Startup] OpenAI’s chief scientist has thoughts on how to limit AI development  |  [Startup] Why we really fear AI  |  [Japan] U.S. probing alleged spy tied to ex-Nvidia CEO, spy chief says  |  [Malaysia] Only 3,128 5-year-olds register for Penang Year One intake next year  |  [Malaysia] Agong pelihara keseimbangan Perlembagaan menerusi titah pengampunan Najib</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-23.mp3</guid>
-      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-23.mp3" length="6234322" type="audio/mpeg" />
-      <itunes:duration>6:29</itunes:duration>
     </item>
   </channel>
 </rss>
