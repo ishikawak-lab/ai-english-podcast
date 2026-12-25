@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Education" />
     <item>
+      <title>2026-12-25 | SOAR | Ken's AI English Podcast</title>
+      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-25.mp3</link>
+      <description>[Japan] Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation  |  [AI] AI is giving people an extreme case of future shock  |  [Startup] In defense of OpenAI’s anti-capitalist poet AI agents  |  [Japan] Trump says he will not veto U.S. chip export control bill: NBC  |  [Japan] The brief, bright promise of Taisho Japan</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-25.mp3</guid>
+      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-25.mp3" length="7203987" type="audio/mpeg" />
+      <itunes:duration>7:30</itunes:duration>
+    </item>
+    <item>
       <title>2026-12-24 | Before-After-Bridge | Ken's AI English Podcast</title>
       <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-24.mp3</link>
       <description>[Startup] Inside Anthropic, AI agents run the show and humans try to catch up  |  [Malaysia] Seven Umno ministers, five deputies submit resignation letters  |  [Startup] Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’  |  [Startup] Malaysia’s chip boom has a clear 2027 and a foggy 2028  |  [Startup] Tesla delivers its first Cybercab to a private customer</description>
@@ -268,15 +277,6 @@
       <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-25.mp3</guid>
       <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-25.mp3" length="6035373" type="audio/mpeg" />
       <itunes:duration>6:17</itunes:duration>
-    </item>
-    <item>
-      <title>2026-11-24 | PSI | Ken's AI English Podcast</title>
-      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-24.mp3</link>
-      <description>[Japan] South Korea scrambles jets as Russian warplanes enter air zone  |  [Japan] North Korea threatens to close Swiss diplomatic office  |  [Startup] AI reached Indonesia’s bank call centres, but it never reached the boardroom  |  [Startup] Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes  |  [Malaysia] Miti to advise data centres against hosting US-blacklisted firms</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-24.mp3</guid>
-      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-24.mp3" length="6992082" type="audio/mpeg" />
-      <itunes:duration>7:17</itunes:duration>
     </item>
   </channel>
 </rss>
