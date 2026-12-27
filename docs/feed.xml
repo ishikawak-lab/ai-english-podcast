@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Education" />
     <item>
+      <title>2026-12-27 | Pyramid | Ken's AI English Podcast</title>
+      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-27.mp3</link>
+      <description>[Startup] North Korean crypto hacks are reportedly powered by AI and social engineering  |  [Startup] Study finds AI chatbots abandon safe medical advice when users push back  |  [Startup] The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield  |  [Startup] The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield  |  [Japan] 2026 was marked by new adventures for Tokyo’s top chefs</description>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-27.mp3</guid>
+      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-27.mp3" length="5512924" type="audio/mpeg" />
+      <itunes:duration>5:44</itunes:duration>
+    </item>
+    <item>
       <title>2026-12-26 | 5Ws+H | Ken's AI English Podcast</title>
       <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-26.mp3</link>
       <description>[Japan] King Charles warns AI must not eclipse humanity in Christmas message  |  [Startup] 2026 was the year AI pace-quitting became a thing  |  [Japan] My Number data from 300,000 accounts possibly leaked in cyberattack  |  [Startup] Your next customer may never click a link: What AI search means for your website  |  [Startup] A look back at the European unicorns of 2026</description>
@@ -268,15 +277,6 @@
       <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-27.mp3</guid>
       <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-27.mp3" length="5639148" type="audio/mpeg" />
       <itunes:duration>5:52</itunes:duration>
-    </item>
-    <item>
-      <title>2026-11-26 | Before-After-Bridge | Ken's AI English Podcast</title>
-      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-26.mp3</link>
-      <description>[Malaysia] Petronas ships first Malaysia-produced Bio-LNG cargo to Japan  |  [Japan] North Korea's Kim urges wider tactical nuclear weapons deployment  |  [Startup] From coffee carts to stablecoins: SEA’s 60 rising startups, and our bets on each  |  [Japan] Community cafeterias for kids in Japan hit record 13,800  |  [Startup] FCC approves SpaceX plan to put AI data centers in space</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-26.mp3</guid>
-      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-26.mp3" length="7733123" type="audio/mpeg" />
-      <itunes:duration>8:03</itunes:duration>
     </item>
   </channel>
 </rss>
