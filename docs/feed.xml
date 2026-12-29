@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Education" />
     <item>
+      <title>2026-12-29 | PSI | Ken's AI English Podcast</title>
+      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-29.mp3</link>
+      <description>[Malaysia] Chinese AI companion app barred by Apple hits US$1bil valuation  |  [Malaysia] Standard Chartered hit by second online banking outage this month across Asia, Africa  |  [Startup] When OpenAI ships your roadmap: 5 lessons for AI founders in 2027  |  [Startup] Megaspeed now faces criminal charges in Singapore  |  [Startup] AI’s gift to workers in 2027 could be more security holes to patch</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-29.mp3</guid>
+      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-29.mp3" length="6399834" type="audio/mpeg" />
+      <itunes:duration>6:39</itunes:duration>
+    </item>
+    <item>
       <title>2026-12-28 | PREP | Ken's AI English Podcast</title>
       <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-28.mp3</link>
       <description>[Japan] Trump says he won’t sign chip export control bill, but will allow it to become law  |  [Japan] Will AI vindicate Karl Marx?  |  [Startup] US$14.2B raised, 35 per cent fewer deals: Southeast Asia’s 2026 was a boom for the few  |  [Startup] Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’  |  [Malaysia] Revisiting the Look East Policy</description>
@@ -268,15 +277,6 @@
       <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-29.mp3</guid>
       <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-29.mp3" length="6342991" type="audio/mpeg" />
       <itunes:duration>6:36</itunes:duration>
-    </item>
-    <item>
-      <title>2026-11-28 | 5Ws+H | Ken's AI English Podcast</title>
-      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-28.mp3</link>
-      <description>[Japan] OpenAI says Apple pressured suppliers to shun its devices  |  [Startup] Three weeks after a US$15B pledge, Google gets a US$145.8M lawsuit from Malaysia  |  [Startup] Washington now decides who rents SEA’s GPUs, and Fitch says lenders have noticed  |  [Startup] Ecosystem Roundup: Nvidia pauses SEA server shipments as export scrutiny reaches the hubs  |  [Startup] Nvidia hits pause on chip shipments to Southeast Asia</description>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-28.mp3</guid>
-      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-28.mp3" length="6551135" type="audio/mpeg" />
-      <itunes:duration>6:49</itunes:duration>
     </item>
   </channel>
 </rss>
