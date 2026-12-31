@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Education" />
     <item>
+      <title>2026-12-31 | Before-After-Bridge | Ken's AI English Podcast</title>
+      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-31.mp3</link>
+      <description>[Japan] Generative AI certification test gains popularity as Japan lags in AI adoption  |  [Japan] AI warnings trigger a push to replace world’s cryptography  |  [AI] Roundtables: Unveiling the 10 Breakthrough Technologies of 2027  |  [Startup] Sovereign AI, but the chips answer to Washington  |  [Japan] New Year ceasefire between Russia and Ukraine begins after deadly strikes</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-31.mp3</guid>
+      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-31.mp3" length="6228470" type="audio/mpeg" />
+      <itunes:duration>6:29</itunes:duration>
+    </item>
+    <item>
       <title>2026-12-30 | SCR | Ken's AI English Podcast</title>
       <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-30.mp3</link>
       <description>[Japan] Ukraine’s drone chief is getting worried about AI use in warfare  |  [Malaysia] Nvidia's grip on AI market loosens as Huang's troubles persist  |  [RealEstate] He asked to learn building inside-out; now he’s built an AI platform  |  [Japan] Japan urges deescalation on Cuba, but avoids singling out U.S. over strikes  |  [Startup] Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture</description>
@@ -268,15 +277,6 @@
       <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-01.mp3</guid>
       <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-01.mp3" length="5638312" type="audio/mpeg" />
       <itunes:duration>5:52</itunes:duration>
-    </item>
-    <item>
-      <title>2026-11-30 | PREP | Ken's AI English Podcast</title>
-      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-30.mp3</link>
-      <description>[Startup] From smart contact lenses to smart bandages, tech is getting closer to the human body  |  [Startup] The future is easier to see than tomorrow: A year-end reflection on geopolitics, AI and the need to think deeply  |  [Japan] White House downplays security risk of Jensen Huang's affair as Nvidia CEO heads to Capitol Hill  |  [Japan] Japan’s factory output unexpectedly dips after inventory buildup  |  [Startup] When AI writes your CV and AI screens it, who gets hired?</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-30.mp3</guid>
-      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-11-30.mp3" length="5998175" type="audio/mpeg" />
-      <itunes:duration>6:14</itunes:duration>
     </item>
   </channel>
 </rss>
