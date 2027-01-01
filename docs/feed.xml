@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Education" />
     <item>
+      <title>2027-01-01 | SOAR | Ken's AI English Podcast</title>
+      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2027-01-01.mp3</link>
+      <description>[Startup] AI is coming up with math that even experts find strange  |  [Japan] China’s Xi calls for peaceful Taiwan ties as Trump remarks stir concern  |  [Japan] Xi calls on more people in Taiwan to join the 'reunification' cause in New Year message  |  [Startup] Sovereign AI, but the chips answer to Washington  |  [Startup] The next wave of fusion power startups promises to do it cheaper and faster</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2027-01-01.mp3</guid>
+      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2027-01-01.mp3" length="6427001" type="audio/mpeg" />
+      <itunes:duration>6:41</itunes:duration>
+    </item>
+    <item>
       <title>2026-12-31 | Before-After-Bridge | Ken's AI English Podcast</title>
       <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-31.mp3</link>
       <description>[Japan] Generative AI certification test gains popularity as Japan lags in AI adoption  |  [Japan] AI warnings trigger a push to replace world’s cryptography  |  [AI] Roundtables: Unveiling the 10 Breakthrough Technologies of 2027  |  [Startup] Sovereign AI, but the chips answer to Washington  |  [Japan] New Year ceasefire between Russia and Ukraine begins after deadly strikes</description>
@@ -268,15 +277,6 @@
       <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-02.mp3</guid>
       <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-02.mp3" length="6540686" type="audio/mpeg" />
       <itunes:duration>6:48</itunes:duration>
-    </item>
-    <item>
-      <title>2026-12-01 | PSI | Ken's AI English Podcast</title>
-      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-01.mp3</link>
-      <description>[Startup] AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst  |  [Malaysia] Anwar: Google confident in Malaysia's stability, TNB's power capacity  |  [Startup] The China+1 escape hatch is narrowing as the US tariff net sweeps across ASEAN  |  [Startup] India leads Soket’s $27M round after VCs balked at its AI model ambitions  |  [AI] Here’s what you need to know about AI’s potential threat to encryption</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-01.mp3</guid>
-      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-01.mp3" length="5638312" type="audio/mpeg" />
-      <itunes:duration>5:52</itunes:duration>
     </item>
   </channel>
 </rss>
