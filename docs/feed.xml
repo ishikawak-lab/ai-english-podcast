@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Education" />
     <item>
+      <title>2027-01-02 | 5Ws+H | Ken's AI English Podcast</title>
+      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2027-01-02.mp3</link>
+      <description>[Japan] U.S. and Israel launch joint strikes against Iran  |  [Japan] NISA program for children to promote early asset building  |  [Startup] AI is coming up with math that even experts find strange  |  [Japan] U.S.-Israel attacks raise question over fate of Iran’s new supreme leader  |  [Startup] SPACs are back, and robot makers are lining up to use them</description>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2027-01-02.mp3</guid>
+      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2027-01-02.mp3" length="8455775" type="audio/mpeg" />
+      <itunes:duration>8:48</itunes:duration>
+    </item>
+    <item>
       <title>2027-01-01 | SOAR | Ken's AI English Podcast</title>
       <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2027-01-01.mp3</link>
       <description>[Startup] AI is coming up with math that even experts find strange  |  [Japan] China’s Xi calls for peaceful Taiwan ties as Trump remarks stir concern  |  [Japan] Xi calls on more people in Taiwan to join the 'reunification' cause in New Year message  |  [Startup] Sovereign AI, but the chips answer to Washington  |  [Startup] The next wave of fusion power startups promises to do it cheaper and faster</description>
@@ -268,15 +277,6 @@
       <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-03.mp3</guid>
       <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-03.mp3" length="7552147" type="audio/mpeg" />
       <itunes:duration>7:52</itunes:duration>
-    </item>
-    <item>
-      <title>2026-12-02 | SCR | Ken's AI English Podcast</title>
-      <link>https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-02.mp3</link>
-      <description>[Japan] Warren Buffett, legendary investor who built Berkshire Hathaway empire, dies at 96  |  [Startup] AWS is making Anthropic Claude available on-premises for the first time  |  [Startup] OpenAI rolls out Dots agent to ChatGPT Plus  |  [Startup] Instagram cracks down on undisclosed realistic AI-generated content  |  [Startup] Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-02.mp3</guid>
-      <enclosure url="https://ishikawak-lab.github.io/ai-english-podcast/audio/2026-12-02.mp3" length="6540686" type="audio/mpeg" />
-      <itunes:duration>6:48</itunes:duration>
     </item>
   </channel>
 </rss>
